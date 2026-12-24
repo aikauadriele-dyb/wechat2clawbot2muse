@@ -34,7 +34,7 @@
                         └─ mirror.jsonl    全部收发镜像日志
 ```
 
-桥接本身不绑定任何 AI 框架：入站落文件、出站读文件。Muse 侧用 hook/cron 轮询 inbox、把回复写进 outbox；换成别的 agent 框架同样成立。Muse 侧胶水层（入站唤醒、延迟信号、镜像归类、保活）的完整设计见 [docs/claude-side.md](docs/claude-side.md)。
+桥接本身不绑定任何 AI 框架：入站落文件、出站读文件。Muse 侧用 hook/cron 轮询 inbox、把回复写进 outbox；换成别的 agent 框架同样成立。Muse 侧胶水层（入站唤醒、延迟信号、镜像归类、保活）的完整设计见 [docs/muse-side.md](docs/muse-side.md)。
 
 ## 快速开始
 
