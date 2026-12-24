@@ -1,0 +1,30 @@
+# credentials & secrets — never commit
+credentials.json
+proxy.env
+*.env
+
+# runtime state & logs
+state.json
+history.json
+mirror.jsonl
+mirror-offset.txt
+mirror-chats.json
+sent_log.json
+daemon.log
+login.log
+daemon.pid
+daemon.lock
+heartbeat
+last_ok
+qr.png
+
+# message queues & media
+inbox/
+outbox/
+processed/
+media/
+raw/
+
+# python
+__pycache__/
+vendor/
